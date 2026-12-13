@@ -39,6 +39,9 @@ void merge(vector<int>& v){
     merge(v2);
 
     mergeSort(v1,v2,v);
+
+    v1.clear();
+    v2.clear();
 }
 int main(){
     int n; 
